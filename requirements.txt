@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy
+scipy
+statsmodels>=0.14
+scikit-learn>=1.3
+matplotlib
+openpyxl
+python-docx
+sentence-transformers   # only needed for --embedder st (the default in run_all.sh)
